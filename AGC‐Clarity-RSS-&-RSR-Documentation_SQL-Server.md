@@ -1,9 +1,9 @@
 # How We Create AGC RSS & RSR Tables - SQL Server Documentation
 ## Description
 
-_In this **developer-oriented** documentation,  we will drilled down deep into all the technical details like tables, fields, functions, procedures and triggers, to show how we extract the original data from JWS and SF databases, then do the customer roll up to the customer Level, finally showing our RSS & RSR tables._
+_In this **developer-oriented** documentation,  we will drilled down deep into **all the technical details like tables, fields, functions, procedures and triggers**, to show how we extract the original data from JWS and SF databases, then do the customer roll up to the customer Level, finally showing our RSS & RSR tables._
 
-_You can use it as a data dictionary, a collection of plain English definitions and explanations of all the stuff in front of you on the SQL Server page right now: We would have a separate section for each key database, tableand its columns）, function, procedure and trigger._
+_You can use it as a data dictionary, a collection of plain English definitions and explanations of all the stuff in front of you on the SQL Server page right now: We would have a separate section for each key database, table (and its columns）, function, procedure and trigger._
 
 ## Searching Indexes
 1. [How to Get into the SQL Server Page?](#How-to-Get-into-the-SQL-Server-Page?)
@@ -51,7 +51,14 @@ _Here we focus on the 2 databases: **JwsData1**, which is where the data comes f
 #### Description
 _Let's start with JwsData1, because that's where everything starts as the source database.JwsData1 here is a replica of the real JWSdata1 that is maintained by SQL Server asynchronous replication. So it's from a few seconds to a few minutes behind the real thing. The JWS application is a third party application and no one is allowed to alter their database in any way.So we're going to copy the real data within a minute or two of it actually happening._
 
+
 #### Tables
+
+##### Searching Indexes
+1. [dbo.SF_Holiday Table](#dbosf_holiday-table)
+2. [tablename](#server)
+
+
 
 ##### dbo.SF_Holiday Table
 ###### Introduction
