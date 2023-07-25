@@ -34,6 +34,8 @@ _5. When you enter the Bomgar page, find _**Server AGJWSSFIDB01**_ from the data
 
 _6.Once you get to that machine, you log in as a windows domain account. Input the password, then you'll see the SQL Server page._
 
+
+![image](https://github.com/Jin970516/RSS_RSR_Documentation/blob/main/Windows.png)
 ![image](https://github.com/Jin970516/RSS_RSR_Documentation/blob/main/DataBaseFirstPage.png)
 
 
